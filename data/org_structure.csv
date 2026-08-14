@@ -1,0 +1,141 @@
+﻿name,node_type,description,parent_id
+HOLD_HLD,holding,Холдинг,
+HOLD_BRD,board,Совет директоров,1
+ASMG_BLK,block,Блок управления активами,1
+LARD_DEPT,department,Департамент земельных активов,3
+LBKG_DIR,directorate,Упр-е земельным банком,4
+REGS_SECT,section,Отдел оформления прав,5
+CADS_SECT,section,Отдел агрокадастра,5
+CPS_SECT,section,Отдел защиты растений,5
+SEED_SECT,section,Отдел семеноводства,5
+MECH_DIR,directorate,Управление механизации,4
+FUEL_SECT,section,Отдел снабжения ГСМ,10
+RTU_SECT,section,Ремонтно-тех. участок,10
+PROC_DEPT,department,Департамент переработки,3
+PTD_DIR,directorate,Произв.-техн. управление,13
+TLAB_SECT,section,Технол. отдел (лаб.),14
+FCON_SECT,section,Пищевой контроль,14
+ITEN_DIR,directorate,Инженерно-тех. управление,13
+ENER_SECT,section,Отдел главного энергетика,17
+BEXP_SECT,section,Служба экспл. зданий,17
+SCMT_DEPT,department,Департамент цепочек поставок,3
+PLOG_DIR,directorate,Упр-е первичной логистики,20
+EDSP_SECT,section,Дисп. служба элеваторов,21
+GWET_SECT,section,Отд. контр. влажности,21
+TRAN_DIR,directorate,Транспортное управление,20
+LDIS_SECT,section,Логист. диспетчеризация,24
+REPR_SECT,section,Ремонтный отдел,24
+WLOG_DIR,directorate,Упр-е складской логистики,20
+RDCX_SECT,section,Складские комплексы,26
+SHIP_SECT,section,Отгрузочный комплекс,26
+TPLN_DIR,directorate,Упр-е товарного планирования,20
+INAN_SECT,section,Аналитика остатков,29
+BPBY_SECT,section,Бюджетирование закупок,29
+CMBL_BLK,block,Коммерческий блок,1
+MKTG_DEPT,department,Департамент маркетинга,8
+BPBG_DIR,directorate,Упр-е продвижения бренда,32
+CREA_SECT,section,Креативный отдел,33
+PUBL_SECT,section,PR-отдел,33
+DMKT_DIR,directorate,Упр-е цифрового маркетинга,32
+ADVT_SECT,section,Контекстная реклама,36
+SOCM_SECT,section,SEO & SMM,36
+TRMK_DIR,directorate,Упр-е трейд-маркетинга,32
+RTMN_SECT,section,Мотивация сетей,39
+MERC_SECT,section,Мерчандайзинг,39
+CMMM_DEPT,department,Деп. категорийного менеджмента,8
+PPMO_DIR,directorate,Упр-е ценообразования,42
+PAUD_SECT,section,Ценовой аудит,43
+PPRO_SECT,section,Промо-планирование,43
+ASMG_DIR,directorate,Упр-е ассортимента,42
+ACOM_SECT,section,Ассортиментный комитет,46
+NSKU_SECT,section,Разработка SKU,46
+FFSN_DIR,directorate,Упр-е с фед. сетями,42
+KAMG_SECT,section,Key Account Mgmt,49
+TCTR_SECT,section,Договорной отдел,49
+EXOP_DEPT,department,Деп. экспортных операций,8
+ICNT_DIR,directorate,Упр-е межд. контрактования,52
+FTLG_SECT,section,Юридический отдел ВЭД,53
+CURR_SECT,section,Валютный контроль,53
+WMRK_DIR,directorate,Упр-е аналитики рынков,52
+EXCH_SECT,section,Биржевая аналитика,56
+GEOP_SECT,section,Геополитические риски,56
+FJBL_BLK,block,Финансово-юридический блок,1
+FIND_DEPT,department,Финансовый департамент,59
+PECO_DIR,directorate,Планово-экон. управление,60
+BUDG_SECT,section,Бюджетный офис,61
+MREP_SECT,section,Управленческая отчетность,61
+TRES_DIR,directorate,Казначейство,60
+PAYM_SECT,section,Платежный календарь,64
+LEND_SECT,section,Кредитование,64
+TAXX_DIR,directorate,Налоговое управление,60
+VATX_SECT,section,НДС и акцизы,67
+CITX_SECT,section,Корпоративный налог,67
+IFRS_DIR,directorate,МСФО и консолидация,60
+IREP_SECT,section,Междунар. отчетность,70
+CFMD_SECT,section,Консолидированная модель,70
+LEGL_DEPT,department,Юридический департамент,59
+LITG_DIR,directorate,Судебно-претензионное упр.,73
+LAND_SECT,section,Земельные споры,74
+ARBT_SECT,section,Арбитраж,74
+CORP_DIR,directorate,Корпоративное управление,73
+BRDS_SECT,section,Совет директоров,77
+MSNA_SECT,section,Слияния и поглощения,77
+CONT_DIR,directorate,Договорное управление,73
+CAPX_SECT,section,Подрядчики (CAPEX),80
+SUPP_SECT,section,Поставщики сырья,80
+STBL_BLK,block,Стратегический блок,1
+CRDI_DEPT,department,Деп. корп. развития,83
+INAN_DIR,directorate,Упр-е инвест. анализа,84
+CEVA_SECT,section,Оценка CAPEX,85
+EBTD_SECT,section,Моделирование EBITDA,85
+MNAV_DIR,directorate,Упр-е M&A,84
+DDUE_SECT,section,Due Diligence,88
+INTG_SECT,section,Интеграция компаний,88
+GRST_DIR,directorate,GR-стратегия,84
+LOBB_SECT,section,Лобби в Минсельхозе,91
+RREL_SECT,section,Связи с регионами,91
+ANDC_DIR,directorate,Аналитический центр,83
+BIOR_DIR,directorate,Упр-е BI и отчетности,94
+PBIE_SECT,section,PowerBI для CEO,95
+DBRD_SECT,section,Dashboards,95
+DSCI_DIR,directorate,Упр-е Data Science,94
+PRAN_SECT,section,Предиктивная аналитика,98
+YFOR_SECT,section,Прогноз урожайности,98
+DARC_DIR,directorate,Упр-е арх. данных,94
+MDAT_SECT,section,Единый мастер-данных,101
+DWHS_SECT,section,Хранилище данных,101
+ADMB_BLK,block,Административный блок,1
+ITIN_DEPT,department,Деп. инфр-ры,104
+CDOC_DIR,directorate,Упр-е эксплуатации ЦОД,105
+SERV_SECT,section,Серверная инфраструктура,106
+CLOU_SECT,section,Облака (AWS/Azure),106
+SDES_DIR,directorate,Service Desk,105
+HELP_SECT,section,Helpdesk,109
+ITSM_SECT,section,ITSM-процессы,109
+ISEC_DIR,directorate,Инф. безопасность,105
+DDOS_SECT,section,Защита от DDoS,112
+CYBE_SECT,section,Кибербезопасность заводов,112
+FNCB_BLK,block,Функц. блок (CEO),1
+HRDV_DIR,directorate,Дирекция по персоналу,115
+RECP_MGMT,management,Центр подбора персонала,116
+MHIR_SECT,section,Массовый найм,117
+EXSR_SECT,section,Executive Search,117
+CNBS_MGMT,management,C&B,116
+SALA_SECT,section,Расчет зарплат,119
+BONU_SECT,section,Система премирования,119
+ORDV_MGMT,management,Орг. развитие,116
+BUSP_SECT,section,Бизнес-процессы,122
+RENG_SECT,section,Реинжиниринг,122
+ALEA_MGMT,management,Академия лидерства,116
+LEAD_SECT,section,Программа «Лидер»,125
+ETRN_SECT,section,Тренинги рук-лей,125
+SBGR_MGMT,management,Деп. безоп. и GR,116
+ECOS_DIV,division,Экономическая безоп.,128
+CHCK_SECT,section,Проверки контрагентов,129
+ATHF_SECT,section,Борьба с хищениями,129
+PHSG_DIV,division,Физическая охрана,128
+FOGS_SECT,section,Охрана ферм,132
+ACCS_SECT,section,Пропускной режим,132
+GOVR_DIV,division,GR,128
+GOVE_SECT,section,Работа с губернаторами,135
+ASSO_SECT,section,Участие в ассоциациях,135
